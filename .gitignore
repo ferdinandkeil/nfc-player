@@ -1,0 +1,35 @@
+# Build artifacts
+*.o
+*.obj
+
+# Binaries
+spotify_daemon
+tlv_extract
+read_full_tag
+mifare_check
+
+# Utility outputs
+*.hex
+*.bin
+*.log
+
+# pkg-config or other generated files
+config.log
+config.status
+
+# Temporary files
+*~
+#*#
+*.swp
+*.swo
+
+# IDE / editor
+.vscode/
+.idea/
+.cache/
+
+# macOS
+.DS_Store
+
+# Misc
+tags

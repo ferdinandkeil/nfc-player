@@ -1,0 +1,21 @@
+[Unit]
+Description=NFC Player Spotify Daemon
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/spotify_daemon
+Restart=on-failure
+RestartSec=2
+
+# If you run Mopidy on the same host, it's common to run the daemon as the
+# regular user that has access to the NFC device.
+User=pi
+Group=pi
+
+# Optional, but helps if you log relative paths or want a predictable cwd.
+WorkingDirectory=/home/pi/nfc-player
+
+[Install]
+WantedBy=multi-user.target
